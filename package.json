@@ -1,7 +1,7 @@
 {
     "name": "whois-api",
     "version": "1.0.0",
-    "description": "Lightweight native WHOIS lookup API built with Koa",
+    "description": "A lightweight, zero-dependency WHOIS query API service built on Node.js + Koa.",
     "keywords": [
         "whois",
         "api",
