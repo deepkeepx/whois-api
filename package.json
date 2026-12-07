@@ -1,0 +1,43 @@
+{
+    "name": "whois-api",
+    "version": "1.0.0",
+    "description": "Lightweight native WHOIS lookup API built with Koa",
+    "keywords": [
+        "whois",
+        "api",
+        "domain",
+        "lookup",
+        "koa",
+        "tcp",
+        "microservice",
+        "docker",
+        "deepkeepx",
+        "zero-dependency"
+    ],
+    "license": "MIT",
+    "author": {
+        "name": "DeepkeepX",
+        "email": "deepkeepx@gmail.com",
+        "url": "https://github.com/deepkeepx"
+    },
+    "main": "app.js",
+    "scripts": {
+        "start": "node --env-file=.env app.js",
+        "dev": "node --env-file=.env --watch app.js"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {
+        "@koa/router": "^12.0.1",
+        "koa": "^2.15.3"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/deepkeepx/whois-api.git"
+    },
+    "bugs": {
+        "url": "https://github.com/deepkeepx/whois-api/issues"
+    },
+    "homepage": "https://github.com/deepkeepx/whois-api#readme"
+}
